@@ -1,0 +1,6 @@
+id: foxden/house-rules:review-depth
+type: enum
+description: How thorough the house-rules review should be.
+default: normal
+enum: [quick, normal, thorough]
+scope: [device, project]

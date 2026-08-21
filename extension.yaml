@@ -1,0 +1,10 @@
+manifest_version: 1
+id: foxden/house-rules
+name: House Rules
+description: One skill with a bundled reference, and a setting the skill body reads.
+version: 1.0.0
+compatibility:
+  extension_api: "^1.0.0"
+dependencies:
+  painted-wolf/platform:
+    version: "^1.0.0"
