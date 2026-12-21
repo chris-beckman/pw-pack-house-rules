@@ -9,7 +9,8 @@ One sentence naming the depth in force and the number of findings.
 ## 2. The findings
 
 A numbered list, most-severe first. Every entry is one sentence and names `file:line`.
-No entry speculates: if you did not read the code, it is not a finding.
+Only report issues supported by code you inspected. If the count is zero, write
+“No findings.” in place of the list.
 
 ## 3. What you did not cover
 
